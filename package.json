@@ -1,0 +1,13 @@
+{
+  "name": "linguini",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Frasi utili per viaggiare: vietnamita, cambogiano e inglese",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test",
+    "audio": "node --env-file-if-exists=.env tools/genera-audio.mjs",
+    "revisione": "node tools/esporta-frasi.mjs | python tools/crea-fogli.py"
+  }
+}
