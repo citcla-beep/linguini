@@ -1,1 +1,1258 @@
-{}
+{
+ "vi": {
+  "hello": {
+   "text": "Xin chào",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "3b17e3c09e"
+  },
+  "thanks": {
+   "text": "Cảm ơn",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "390a760b0b"
+  },
+  "please": {
+   "text": "Làm ơn",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "d12ed31718"
+  },
+  "yes": {
+   "text": "Vâng",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "0f7b353afe"
+  },
+  "no": {
+   "text": "Không",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "56f9019601"
+  },
+  "sorry": {
+   "text": "Xin lỗi",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "a8f699be14"
+  },
+  "bye": {
+   "text": "Tạm biệt",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "d521f63f3c"
+  },
+  "how-are-you": {
+   "text": "Bạn khỏe không?",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "be425cce19"
+  },
+  "from-italy": {
+   "text": "Tôi đến từ Ý",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "9609ab3558"
+  },
+  "nice-to-meet": {
+   "text": "Rất vui được gặp bạn",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "d97bb55e03"
+  },
+  "dont-understand": {
+   "text": "Tôi không hiểu",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "690bad12f2"
+  },
+  "speak-english": {
+   "text": "Bạn nói tiếng Anh không?",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "a415a2e30e"
+  },
+  "slowly": {
+   "text": "Làm ơn nói chậm lại",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "744f3968eb"
+  },
+  "repeat": {
+   "text": "Bạn nhắc lại được không?",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "0157d98e9f"
+  },
+  "what-is-this": {
+   "text": "Cái này là gì?",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "643abc4bcb"
+  },
+  "write-it": {
+   "text": "Bạn viết ra được không?",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "3e4042c0ec"
+  },
+  "help-me": {
+   "text": "Bạn giúp tôi được không?",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "4110b6c5e0"
+  },
+  "dont-know": {
+   "text": "Tôi không biết",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "7072ecf0b1"
+  },
+  "one-moment": {
+   "text": "Xin chờ một chút",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "8e52be6dd2"
+  },
+  "no-problem": {
+   "text": "Không sao đâu",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "c4044d1371"
+  },
+  "n1": {
+   "text": "Một",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "9e077c6afa"
+  },
+  "n2": {
+   "text": "Hai",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "26a36d7169"
+  },
+  "n3": {
+   "text": "Ba",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "e21c44ed27"
+  },
+  "n4": {
+   "text": "Bốn",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "032f42fc5e"
+  },
+  "n5": {
+   "text": "Năm",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "461849d450"
+  },
+  "n6": {
+   "text": "Sáu",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "e2a0f3e872"
+  },
+  "n7": {
+   "text": "Bảy",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "4ae08a17a1"
+  },
+  "n8": {
+   "text": "Tám",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "b627faf00a"
+  },
+  "n9": {
+   "text": "Chín",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "e0d3ee1b1c"
+  },
+  "n10": {
+   "text": "Mười",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "c8079b5948"
+  },
+  "n100": {
+   "text": "Một trăm",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "cd32cc5410"
+  },
+  "n1000": {
+   "text": "Một nghìn",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "3f1c20921a"
+  },
+  "how-much": {
+   "text": "Cái này bao nhiêu tiền?",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "7c7121b91a"
+  },
+  "too-expensive": {
+   "text": "Đắt quá",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "30c3a57df2"
+  },
+  "discount": {
+   "text": "Bớt một chút được không?",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "922fce46b6"
+  },
+  "want-this": {
+   "text": "Tôi muốn cái này",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "cf6fd99008"
+  },
+  "card": {
+   "text": "Tôi trả bằng thẻ được không?",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "43b885a802"
+  },
+  "atm": {
+   "text": "Cây ATM ở đâu?",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "08fe939779"
+  },
+  "bigger": {
+   "text": "Có cái lớn hơn không?",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "60aa734d28"
+  },
+  "just-looking": {
+   "text": "Tôi chỉ xem thôi",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "b0e9a566fd"
+  },
+  "receipt": {
+   "text": "Cho tôi xin hóa đơn",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "b7639a51bb"
+  },
+  "dollars": {
+   "text": "Ở đây nhận đô la không?",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "87c96cad60"
+  },
+  "menu": {
+   "text": "Cho tôi xem thực đơn",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "db25bc3b79"
+  },
+  "water": {
+   "text": "Nước suối",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "f4f7766653"
+  },
+  "not-spicy": {
+   "text": "Không cay",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "c788c22bbb"
+  },
+  "no-meat": {
+   "text": "Tôi không ăn thịt",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "73fb8db161"
+  },
+  "no-peanuts": {
+   "text": "Tôi không thể ăn đậu phộng",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "39db0199bf"
+  },
+  "coffee": {
+   "text": "Cho tôi một cà phê",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "990feaa7ac"
+  },
+  "beer": {
+   "text": "Cho tôi một chai bia",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "330a090fd0"
+  },
+  "no-ice": {
+   "text": "Không đá",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "f2d9d0bd19"
+  },
+  "delicious": {
+   "text": "Ngon quá!",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "00d2159167"
+  },
+  "bill": {
+   "text": "Làm ơn tính tiền",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "b2298e0ef2"
+  },
+  "toilet": {
+   "text": "Nhà vệ sinh ở đâu?",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "e951e71108"
+  },
+  "take-me": {
+   "text": "Cho tôi đến địa chỉ này",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "58aa901c53"
+  },
+  "airport": {
+   "text": "Tôi muốn đến sân bay",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "9f9b899a46"
+  },
+  "straight": {
+   "text": "Đi thẳng",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "d340b73ea6"
+  },
+  "right": {
+   "text": "Rẽ phải",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "36614bbd31"
+  },
+  "left": {
+   "text": "Rẽ trái",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "2a1a157b5d"
+  },
+  "stop-here": {
+   "text": "Dừng ở đây",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "b6637b6cbf"
+  },
+  "bus-station": {
+   "text": "Bến xe ở đâu?",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "6ca4da95bf"
+  },
+  "ticket": {
+   "text": "Một vé bao nhiêu tiền?",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "5b7fa4ca19"
+  },
+  "what-time": {
+   "text": "Mấy giờ khởi hành?",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "0fb5fcf6d4"
+  },
+  "far": {
+   "text": "Có xa không?",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "8b2b749ece"
+  },
+  "booking": {
+   "text": "Tôi đã đặt phòng",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "9dcef6b4c0"
+  },
+  "free-room": {
+   "text": "Còn phòng trống không?",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "adfb45d6c4"
+  },
+  "per-night": {
+   "text": "Một đêm bao nhiêu tiền?",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "417acc2136"
+  },
+  "wifi": {
+   "text": "Mật khẩu Wi-Fi là gì?",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "d8b701258a"
+  },
+  "key": {
+   "text": "Cho tôi xin chìa khóa",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "5c5fd00bca"
+  },
+  "ac-broken": {
+   "text": "Điều hòa không hoạt động",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "1db9db6027"
+  },
+  "towel": {
+   "text": "Cho tôi một khăn tắm",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "57e18712aa"
+  },
+  "breakfast": {
+   "text": "Có bao gồm bữa sáng không?",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "47c6ce85fa"
+  },
+  "checkout": {
+   "text": "Mấy giờ trả phòng?",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "67b26bbe7d"
+  },
+  "luggage": {
+   "text": "Tôi gửi hành lý ở đây được không?",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "3080484890"
+  },
+  "help": {
+   "text": "Cứu tôi với!",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "2390017388"
+  },
+  "police": {
+   "text": "Hãy gọi cảnh sát",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "2a60c761c3"
+  },
+  "ambulance": {
+   "text": "Hãy gọi xe cứu thương",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "649a005755"
+  },
+  "doctor": {
+   "text": "Tôi cần bác sĩ",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "146c5b050e"
+  },
+  "hospital": {
+   "text": "Bệnh viện ở đâu?",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "5fcf69fd79"
+  },
+  "pharmacy": {
+   "text": "Hiệu thuốc ở đâu?",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "131b2e9953"
+  },
+  "hurts": {
+   "text": "Tôi bị đau ở đây",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "accca8894e"
+  },
+  "passport": {
+   "text": "Tôi bị mất hộ chiếu",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "5f40bc7cd8"
+  },
+  "stolen": {
+   "text": "Tôi bị mất trộm",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "b76fc1c8e9"
+  },
+  "lost": {
+   "text": "Tôi bị lạc đường",
+   "voice": "vi-VN-HoaiMyNeural",
+   "v": "24cf23e8a2"
+  }
+ },
+ "km": {
+  "hello": {
+   "text": "សួស្តី",
+   "voice": "km-KH-SreymomNeural",
+   "v": "ed304627b2"
+  },
+  "thanks": {
+   "text": "អរគុណ",
+   "voice": "km-KH-SreymomNeural",
+   "v": "41c17e16b0"
+  },
+  "please": {
+   "text": "សូម",
+   "voice": "km-KH-SreymomNeural",
+   "v": "353838a2c7"
+  },
+  "yes-m": {
+   "text": "បាទ",
+   "voice": "km-KH-PisethNeural",
+   "v": "1d33a78346"
+  },
+  "yes-f": {
+   "text": "ចាស",
+   "voice": "km-KH-SreymomNeural",
+   "v": "da750260c1"
+  },
+  "no": {
+   "text": "ទេ",
+   "voice": "km-KH-SreymomNeural",
+   "v": "0ef2761266"
+  },
+  "sorry": {
+   "text": "សូមទោស",
+   "voice": "km-KH-SreymomNeural",
+   "v": "4dc7211318"
+  },
+  "bye": {
+   "text": "លាហើយ",
+   "voice": "km-KH-SreymomNeural",
+   "v": "4dcde4124c"
+  },
+  "how-are-you": {
+   "text": "សុខសប្បាយទេ?",
+   "voice": "km-KH-SreymomNeural",
+   "v": "8623fe24c8"
+  },
+  "from-italy": {
+   "text": "ខ្ញុំមកពីអ៊ីតាលី",
+   "voice": "km-KH-SreymomNeural",
+   "v": "e68620c882"
+  },
+  "nice-to-meet": {
+   "text": "រីករាយដែលបានជួបអ្នក",
+   "voice": "km-KH-SreymomNeural",
+   "v": "ba09dc0464"
+  },
+  "dont-understand": {
+   "text": "ខ្ញុំមិនយល់ទេ",
+   "voice": "km-KH-SreymomNeural",
+   "v": "eef84f4b69"
+  },
+  "speak-english": {
+   "text": "អ្នកចេះនិយាយភាសាអង់គ្លេសទេ?",
+   "voice": "km-KH-SreymomNeural",
+   "v": "dd9e12e724"
+  },
+  "slowly": {
+   "text": "សូមនិយាយយឺតៗ",
+   "voice": "km-KH-SreymomNeural",
+   "v": "b8f59d9eec"
+  },
+  "repeat": {
+   "text": "សូមនិយាយម្តងទៀត",
+   "voice": "km-KH-SreymomNeural",
+   "v": "71fd82f540"
+  },
+  "what-is-this": {
+   "text": "នេះជាអ្វី?",
+   "voice": "km-KH-SreymomNeural",
+   "v": "44ca28b117"
+  },
+  "write-it": {
+   "text": "សូមសរសេរឱ្យខ្ញុំ",
+   "voice": "km-KH-SreymomNeural",
+   "v": "a329cca703"
+  },
+  "help-me": {
+   "text": "អ្នកអាចជួយខ្ញុំបានទេ?",
+   "voice": "km-KH-SreymomNeural",
+   "v": "5d445678a2"
+  },
+  "dont-know": {
+   "text": "ខ្ញុំមិនដឹងទេ",
+   "voice": "km-KH-SreymomNeural",
+   "v": "8cc5f9fbfc"
+  },
+  "one-moment": {
+   "text": "សូមរង់ចាំបន្តិច",
+   "voice": "km-KH-SreymomNeural",
+   "v": "7ab002ed5f"
+  },
+  "no-problem": {
+   "text": "មិនអីទេ",
+   "voice": "km-KH-SreymomNeural",
+   "v": "1238859695"
+  },
+  "n1": {
+   "text": "មួយ",
+   "voice": "km-KH-SreymomNeural",
+   "v": "10156622c9"
+  },
+  "n2": {
+   "text": "ពីរ",
+   "voice": "km-KH-SreymomNeural",
+   "v": "1655d60b49"
+  },
+  "n3": {
+   "text": "បី",
+   "voice": "km-KH-SreymomNeural",
+   "v": "71b5e44a72"
+  },
+  "n4": {
+   "text": "បួន",
+   "voice": "km-KH-SreymomNeural",
+   "v": "b88097ebf5"
+  },
+  "n5": {
+   "text": "ប្រាំ",
+   "voice": "km-KH-SreymomNeural",
+   "v": "f1a1042ba5"
+  },
+  "n6": {
+   "text": "ប្រាំមួយ",
+   "voice": "km-KH-SreymomNeural",
+   "v": "3a7052b8af"
+  },
+  "n7": {
+   "text": "ប្រាំពីរ",
+   "voice": "km-KH-SreymomNeural",
+   "v": "8748a08459"
+  },
+  "n8": {
+   "text": "ប្រាំបី",
+   "voice": "km-KH-SreymomNeural",
+   "v": "946cda8033"
+  },
+  "n9": {
+   "text": "ប្រាំបួន",
+   "voice": "km-KH-SreymomNeural",
+   "v": "dd0f69ab7f"
+  },
+  "n10": {
+   "text": "ដប់",
+   "voice": "km-KH-SreymomNeural",
+   "v": "7aca978cb2"
+  },
+  "n100": {
+   "text": "មួយរយ",
+   "voice": "km-KH-SreymomNeural",
+   "v": "f8b9faf7dd"
+  },
+  "n1000": {
+   "text": "មួយពាន់",
+   "voice": "km-KH-SreymomNeural",
+   "v": "79c1f60e66"
+  },
+  "how-much": {
+   "text": "នេះថ្លៃប៉ុន្មាន?",
+   "voice": "km-KH-SreymomNeural",
+   "v": "7e0c8dfbe3"
+  },
+  "too-expensive": {
+   "text": "ថ្លៃពេក",
+   "voice": "km-KH-SreymomNeural",
+   "v": "1776717e35"
+  },
+  "discount": {
+   "text": "ចុះថ្លៃបន្តិចបានទេ?",
+   "voice": "km-KH-SreymomNeural",
+   "v": "b6f67a49a8"
+  },
+  "want-this": {
+   "text": "ខ្ញុំចង់បានមួយនេះ",
+   "voice": "km-KH-SreymomNeural",
+   "v": "b9f3a95d22"
+  },
+  "card": {
+   "text": "ខ្ញុំអាចបង់តាមកាតបានទេ?",
+   "voice": "km-KH-SreymomNeural",
+   "v": "e5ee45ca40"
+  },
+  "atm": {
+   "text": "ម៉ាស៊ីន ATMនៅឯណា?",
+   "voice": "km-KH-SreymomNeural",
+   "v": "24d45a73c8"
+  },
+  "bigger": {
+   "text": "មានធំជាងនេះទេ?",
+   "voice": "km-KH-SreymomNeural",
+   "v": "87945dc3b9"
+  },
+  "just-looking": {
+   "text": "ខ្ញុំគ្រាន់តែមើលទេ",
+   "voice": "km-KH-SreymomNeural",
+   "v": "3a480c57dc"
+  },
+  "receipt": {
+   "text": "សូមឱ្យវិក្កយបត្រ",
+   "voice": "km-KH-SreymomNeural",
+   "v": "c18f8d02e5"
+  },
+  "dollars": {
+   "text": "ទទួលលុយដុល្លារទេ?",
+   "voice": "km-KH-SreymomNeural",
+   "v": "e535f4e107"
+  },
+  "menu": {
+   "text": "សូមមើលម៉ឺនុយ",
+   "voice": "km-KH-SreymomNeural",
+   "v": "9a7d4d7640"
+  },
+  "water": {
+   "text": "ទឹកសុទ្ធ",
+   "voice": "km-KH-SreymomNeural",
+   "v": "6ab254bb61"
+  },
+  "not-spicy": {
+   "text": "កុំឱ្យហឹរ",
+   "voice": "km-KH-SreymomNeural",
+   "v": "41efe80e1e"
+  },
+  "no-meat": {
+   "text": "ខ្ញុំមិនញ៉ាំសាច់ទេ",
+   "voice": "km-KH-SreymomNeural",
+   "v": "0a830759d7"
+  },
+  "no-peanuts": {
+   "text": "ខ្ញុំមិនអាចញ៉ាំសណ្តែកដីបានទេ",
+   "voice": "km-KH-SreymomNeural",
+   "v": "8bdf11030d"
+  },
+  "coffee": {
+   "text": "សូមកាហ្វេមួយ",
+   "voice": "km-KH-SreymomNeural",
+   "v": "06a8145de4"
+  },
+  "beer": {
+   "text": "សូមស្រាបៀរមួយ",
+   "voice": "km-KH-SreymomNeural",
+   "v": "0bf159f7a8"
+  },
+  "no-ice": {
+   "text": "កុំដាក់ទឹកកក",
+   "voice": "km-KH-SreymomNeural",
+   "v": "99b4a287fc"
+  },
+  "delicious": {
+   "text": "ឆ្ងាញ់ណាស់!",
+   "voice": "km-KH-SreymomNeural",
+   "v": "b0e067c2ed"
+  },
+  "bill": {
+   "text": "សូមគិតលុយ",
+   "voice": "km-KH-SreymomNeural",
+   "v": "0960151d18"
+  },
+  "toilet": {
+   "text": "បន្ទប់ទឹកនៅឯណា?",
+   "voice": "km-KH-SreymomNeural",
+   "v": "6affc4c7d7"
+  },
+  "take-me": {
+   "text": "សូមជូនខ្ញុំទៅអាសយដ្ឋាននេះ",
+   "voice": "km-KH-SreymomNeural",
+   "v": "cae6e06568"
+  },
+  "airport": {
+   "text": "ខ្ញុំចង់ទៅព្រលានយន្តហោះ",
+   "voice": "km-KH-SreymomNeural",
+   "v": "87c58cadc1"
+  },
+  "straight": {
+   "text": "ទៅត្រង់",
+   "voice": "km-KH-SreymomNeural",
+   "v": "18d7d14bc4"
+  },
+  "right": {
+   "text": "បត់ស្តាំ",
+   "voice": "km-KH-SreymomNeural",
+   "v": "83690f9b36"
+  },
+  "left": {
+   "text": "បត់ឆ្វេង",
+   "voice": "km-KH-SreymomNeural",
+   "v": "75e0630730"
+  },
+  "stop-here": {
+   "text": "ឈប់នៅទីនេះ",
+   "voice": "km-KH-SreymomNeural",
+   "v": "100a640124"
+  },
+  "bus-station": {
+   "text": "ស្ថានីយ៍រថយន្តក្រុងនៅឯណា?",
+   "voice": "km-KH-SreymomNeural",
+   "v": "b0161a35a3"
+  },
+  "ticket": {
+   "text": "សំបុត្រមួយថ្លៃប៉ុន្មាន?",
+   "voice": "km-KH-SreymomNeural",
+   "v": "005491a01e"
+  },
+  "what-time": {
+   "text": "ចេញដំណើរម៉ោងប៉ុន្មាន?",
+   "voice": "km-KH-SreymomNeural",
+   "v": "956b59c647"
+  },
+  "far": {
+   "text": "ឆ្ងាយទេ?",
+   "voice": "km-KH-SreymomNeural",
+   "v": "d31399b6ed"
+  },
+  "booking": {
+   "text": "ខ្ញុំបានកក់បន្ទប់",
+   "voice": "km-KH-SreymomNeural",
+   "v": "fbbb4a012d"
+  },
+  "free-room": {
+   "text": "មានបន្ទប់ទំនេរទេ?",
+   "voice": "km-KH-SreymomNeural",
+   "v": "97aa5400c8"
+  },
+  "per-night": {
+   "text": "មួយយប់ថ្លៃប៉ុន្មាន?",
+   "voice": "km-KH-SreymomNeural",
+   "v": "8120eb89ca"
+  },
+  "wifi": {
+   "text": "ពាក្យសម្ងាត់Wi-Fiគឺជាអ្វី?",
+   "voice": "km-KH-SreymomNeural",
+   "v": "8c386d976b"
+  },
+  "key": {
+   "text": "សូមឱ្យកូនសោមកខ្ញុំ",
+   "voice": "km-KH-SreymomNeural",
+   "v": "c3f891ff39"
+  },
+  "ac-broken": {
+   "text": "ម៉ាស៊ីនត្រជាក់មិនដំណើរការទេ",
+   "voice": "km-KH-SreymomNeural",
+   "v": "24d170b10e"
+  },
+  "towel": {
+   "text": "សូមកន្សែងមួយ",
+   "voice": "km-KH-SreymomNeural",
+   "v": "efaecaff7e"
+  },
+  "breakfast": {
+   "text": "រួមបញ្ចូលអាហារពេលព្រឹកទេ?",
+   "voice": "km-KH-SreymomNeural",
+   "v": "c89b5514f7"
+  },
+  "checkout": {
+   "text": "ត្រូវចេញពីបន្ទប់ម៉ោងប៉ុន្មាន?",
+   "voice": "km-KH-SreymomNeural",
+   "v": "6d97b3f408"
+  },
+  "luggage": {
+   "text": "ខ្ញុំអាចទុកអីវ៉ាន់នៅទីនេះបានទេ?",
+   "voice": "km-KH-SreymomNeural",
+   "v": "90ba493126"
+  },
+  "help": {
+   "text": "ជួយផង!",
+   "voice": "km-KH-SreymomNeural",
+   "v": "4b4e12a9f3"
+  },
+  "police": {
+   "text": "សូមហៅប៉ូលិស",
+   "voice": "km-KH-SreymomNeural",
+   "v": "75a87ea570"
+  },
+  "ambulance": {
+   "text": "សូមហៅឡានពេទ្យ",
+   "voice": "km-KH-SreymomNeural",
+   "v": "256c285abc"
+  },
+  "doctor": {
+   "text": "ខ្ញុំត្រូវការគ្រូពេទ្យ",
+   "voice": "km-KH-SreymomNeural",
+   "v": "dcd937bd9f"
+  },
+  "hospital": {
+   "text": "មន្ទីរពេទ្យនៅឯណា?",
+   "voice": "km-KH-SreymomNeural",
+   "v": "350496f410"
+  },
+  "pharmacy": {
+   "text": "ឱសថស្ថាននៅឯណា?",
+   "voice": "km-KH-SreymomNeural",
+   "v": "0edfacbd06"
+  },
+  "hurts": {
+   "text": "ខ្ញុំឈឺនៅត្រង់នេះ",
+   "voice": "km-KH-SreymomNeural",
+   "v": "828944275e"
+  },
+  "passport": {
+   "text": "ខ្ញុំបាត់លិខិតឆ្លងដែន",
+   "voice": "km-KH-SreymomNeural",
+   "v": "6ed35dd16f"
+  },
+  "stolen": {
+   "text": "គេលួចរបស់ខ្ញុំ",
+   "voice": "km-KH-SreymomNeural",
+   "v": "1f112bd22b"
+  },
+  "lost": {
+   "text": "ខ្ញុំវង្វេងផ្លូវ",
+   "voice": "km-KH-SreymomNeural",
+   "v": "5ad1d146a2"
+  }
+ },
+ "en": {
+  "hello": {
+   "text": "Hello",
+   "voice": "en-US-JennyNeural",
+   "v": "6cea68bae7"
+  },
+  "thanks": {
+   "text": "Thank you",
+   "voice": "en-US-JennyNeural",
+   "v": "3a38d52e06"
+  },
+  "please": {
+   "text": "Please",
+   "voice": "en-US-JennyNeural",
+   "v": "8165262b65"
+  },
+  "yes": {
+   "text": "Yes",
+   "voice": "en-US-JennyNeural",
+   "v": "27db331619"
+  },
+  "no": {
+   "text": "No",
+   "voice": "en-US-JennyNeural",
+   "v": "59fd2d781d"
+  },
+  "sorry": {
+   "text": "Sorry",
+   "voice": "en-US-JennyNeural",
+   "v": "8603dfe634"
+  },
+  "bye": {
+   "text": "Goodbye",
+   "voice": "en-US-JennyNeural",
+   "v": "d308dca200"
+  },
+  "how-are-you": {
+   "text": "How are you?",
+   "voice": "en-US-JennyNeural",
+   "v": "5aa139584c"
+  },
+  "from-italy": {
+   "text": "I'm from Italy",
+   "voice": "en-US-JennyNeural",
+   "v": "0cb1833baa"
+  },
+  "nice-to-meet": {
+   "text": "Nice to meet you",
+   "voice": "en-US-JennyNeural",
+   "v": "691d5c20fb"
+  },
+  "dont-understand": {
+   "text": "I don't understand",
+   "voice": "en-US-JennyNeural",
+   "v": "5c49303e7d"
+  },
+  "speak-english": {
+   "text": "Do you speak English?",
+   "voice": "en-US-JennyNeural",
+   "v": "e8b692784a"
+  },
+  "slowly": {
+   "text": "Please speak slowly",
+   "voice": "en-US-JennyNeural",
+   "v": "6b364cade0"
+  },
+  "repeat": {
+   "text": "Can you repeat that?",
+   "voice": "en-US-JennyNeural",
+   "v": "f4fd6b39af"
+  },
+  "what-is-this": {
+   "text": "What is this?",
+   "voice": "en-US-JennyNeural",
+   "v": "a92eba158d"
+  },
+  "write-it": {
+   "text": "Can you write it down?",
+   "voice": "en-US-JennyNeural",
+   "v": "3445b5757e"
+  },
+  "help-me": {
+   "text": "Can you help me?",
+   "voice": "en-US-JennyNeural",
+   "v": "e7f1757ee0"
+  },
+  "dont-know": {
+   "text": "I don't know",
+   "voice": "en-US-JennyNeural",
+   "v": "b8632525c8"
+  },
+  "one-moment": {
+   "text": "One moment, please",
+   "voice": "en-US-JennyNeural",
+   "v": "9e462d6cd4"
+  },
+  "no-problem": {
+   "text": "No problem",
+   "voice": "en-US-JennyNeural",
+   "v": "8b5651275d"
+  },
+  "n1": {
+   "text": "One",
+   "voice": "en-US-JennyNeural",
+   "v": "e7d58c8b92"
+  },
+  "n2": {
+   "text": "Two",
+   "voice": "en-US-JennyNeural",
+   "v": "19e16c7af5"
+  },
+  "n3": {
+   "text": "Three",
+   "voice": "en-US-JennyNeural",
+   "v": "36d2a48f77"
+  },
+  "n4": {
+   "text": "Four",
+   "voice": "en-US-JennyNeural",
+   "v": "4ba10c6890"
+  },
+  "n5": {
+   "text": "Five",
+   "voice": "en-US-JennyNeural",
+   "v": "ec6b4071ef"
+  },
+  "n6": {
+   "text": "Six",
+   "voice": "en-US-JennyNeural",
+   "v": "f85882d368"
+  },
+  "n7": {
+   "text": "Seven",
+   "voice": "en-US-JennyNeural",
+   "v": "a64e84109b"
+  },
+  "n8": {
+   "text": "Eight",
+   "voice": "en-US-JennyNeural",
+   "v": "5586231976"
+  },
+  "n9": {
+   "text": "Nine",
+   "voice": "en-US-JennyNeural",
+   "v": "4eca840e7e"
+  },
+  "n10": {
+   "text": "Ten",
+   "voice": "en-US-JennyNeural",
+   "v": "4cb355253f"
+  },
+  "n100": {
+   "text": "One hundred",
+   "voice": "en-US-JennyNeural",
+   "v": "c31b8835c0"
+  },
+  "n1000": {
+   "text": "One thousand",
+   "voice": "en-US-JennyNeural",
+   "v": "78a8ae3789"
+  },
+  "how-much": {
+   "text": "How much is it?",
+   "voice": "en-US-JennyNeural",
+   "v": "e32978e8ed"
+  },
+  "too-expensive": {
+   "text": "It's too expensive",
+   "voice": "en-US-JennyNeural",
+   "v": "998bc4eee5"
+  },
+  "discount": {
+   "text": "Can you lower the price?",
+   "voice": "en-US-JennyNeural",
+   "v": "441503cb20"
+  },
+  "want-this": {
+   "text": "I'd like this one",
+   "voice": "en-US-JennyNeural",
+   "v": "6df3b91dc2"
+  },
+  "card": {
+   "text": "Can I pay by card?",
+   "voice": "en-US-JennyNeural",
+   "v": "8b4a258a9d"
+  },
+  "atm": {
+   "text": "Where is the ATM?",
+   "voice": "en-US-JennyNeural",
+   "v": "cf1b60c4d1"
+  },
+  "bigger": {
+   "text": "Do you have a bigger one?",
+   "voice": "en-US-JennyNeural",
+   "v": "ad858edb40"
+  },
+  "just-looking": {
+   "text": "I'm just looking",
+   "voice": "en-US-JennyNeural",
+   "v": "7e5f7932b3"
+  },
+  "receipt": {
+   "text": "Can I have the receipt?",
+   "voice": "en-US-JennyNeural",
+   "v": "53f9535768"
+  },
+  "dollars": {
+   "text": "Do you accept dollars?",
+   "voice": "en-US-JennyNeural",
+   "v": "67fb5323fd"
+  },
+  "menu": {
+   "text": "The menu, please",
+   "voice": "en-US-JennyNeural",
+   "v": "21bc9dd4cf"
+  },
+  "water": {
+   "text": "Bottled water",
+   "voice": "en-US-JennyNeural",
+   "v": "8457681d9b"
+  },
+  "not-spicy": {
+   "text": "Not spicy",
+   "voice": "en-US-JennyNeural",
+   "v": "e590e76312"
+  },
+  "no-meat": {
+   "text": "I don't eat meat",
+   "voice": "en-US-JennyNeural",
+   "v": "7e20f8ca95"
+  },
+  "no-peanuts": {
+   "text": "I can't eat peanuts",
+   "voice": "en-US-JennyNeural",
+   "v": "54013cf805"
+  },
+  "coffee": {
+   "text": "A coffee, please",
+   "voice": "en-US-JennyNeural",
+   "v": "14c5f714cc"
+  },
+  "beer": {
+   "text": "A beer, please",
+   "voice": "en-US-JennyNeural",
+   "v": "899c66ba50"
+  },
+  "no-ice": {
+   "text": "Without ice",
+   "voice": "en-US-JennyNeural",
+   "v": "f12a40e7fc"
+  },
+  "delicious": {
+   "text": "It's delicious!",
+   "voice": "en-US-JennyNeural",
+   "v": "8f662195e7"
+  },
+  "bill": {
+   "text": "The bill, please",
+   "voice": "en-US-JennyNeural",
+   "v": "63886bea18"
+  },
+  "toilet": {
+   "text": "Where is the toilet?",
+   "voice": "en-US-JennyNeural",
+   "v": "ce4f1887c2"
+  },
+  "take-me": {
+   "text": "Take me to this address",
+   "voice": "en-US-JennyNeural",
+   "v": "cc58073b12"
+  },
+  "airport": {
+   "text": "I want to go to the airport",
+   "voice": "en-US-JennyNeural",
+   "v": "499185ae90"
+  },
+  "straight": {
+   "text": "Go straight",
+   "voice": "en-US-JennyNeural",
+   "v": "2009dca501"
+  },
+  "right": {
+   "text": "Turn right",
+   "voice": "en-US-JennyNeural",
+   "v": "d56fc61503"
+  },
+  "left": {
+   "text": "Turn left",
+   "voice": "en-US-JennyNeural",
+   "v": "55c6e661d1"
+  },
+  "stop-here": {
+   "text": "Stop here",
+   "voice": "en-US-JennyNeural",
+   "v": "e907f51fa4"
+  },
+  "bus-station": {
+   "text": "Where is the bus station?",
+   "voice": "en-US-JennyNeural",
+   "v": "b065b48647"
+  },
+  "ticket": {
+   "text": "How much is a ticket?",
+   "voice": "en-US-JennyNeural",
+   "v": "f7ee0ede0e"
+  },
+  "what-time": {
+   "text": "What time does it leave?",
+   "voice": "en-US-JennyNeural",
+   "v": "061d3f058c"
+  },
+  "far": {
+   "text": "Is it far?",
+   "voice": "en-US-JennyNeural",
+   "v": "6c12a933e8"
+  },
+  "booking": {
+   "text": "I booked a room",
+   "voice": "en-US-JennyNeural",
+   "v": "67ec9330f6"
+  },
+  "free-room": {
+   "text": "Do you have a free room?",
+   "voice": "en-US-JennyNeural",
+   "v": "de33f4d6e4"
+  },
+  "per-night": {
+   "text": "How much is it per night?",
+   "voice": "en-US-JennyNeural",
+   "v": "5cc4c7fae5"
+  },
+  "wifi": {
+   "text": "What's the Wi-Fi password?",
+   "voice": "en-US-JennyNeural",
+   "v": "f6bc36e111"
+  },
+  "key": {
+   "text": "The key, please",
+   "voice": "en-US-JennyNeural",
+   "v": "18ad283c89"
+  },
+  "ac-broken": {
+   "text": "The air conditioning doesn't work",
+   "voice": "en-US-JennyNeural",
+   "v": "ac74d4d504"
+  },
+  "towel": {
+   "text": "A towel, please",
+   "voice": "en-US-JennyNeural",
+   "v": "8384976790"
+  },
+  "breakfast": {
+   "text": "Is breakfast included?",
+   "voice": "en-US-JennyNeural",
+   "v": "e4b1ad41c5"
+  },
+  "checkout": {
+   "text": "What time is check-out?",
+   "voice": "en-US-JennyNeural",
+   "v": "3c2df3459a"
+  },
+  "luggage": {
+   "text": "Can I leave my bags here?",
+   "voice": "en-US-JennyNeural",
+   "v": "6e1efbadd2"
+  },
+  "help": {
+   "text": "Help!",
+   "voice": "en-US-JennyNeural",
+   "v": "78902edb02"
+  },
+  "police": {
+   "text": "Call the police",
+   "voice": "en-US-JennyNeural",
+   "v": "4ee14530ce"
+  },
+  "ambulance": {
+   "text": "Call an ambulance",
+   "voice": "en-US-JennyNeural",
+   "v": "0b138fb219"
+  },
+  "doctor": {
+   "text": "I need a doctor",
+   "voice": "en-US-JennyNeural",
+   "v": "2721c89941"
+  },
+  "hospital": {
+   "text": "Where is the hospital?",
+   "voice": "en-US-JennyNeural",
+   "v": "1dc4bdd540"
+  },
+  "pharmacy": {
+   "text": "Where is the pharmacy?",
+   "voice": "en-US-JennyNeural",
+   "v": "924f580d43"
+  },
+  "hurts": {
+   "text": "It hurts here",
+   "voice": "en-US-JennyNeural",
+   "v": "174b6483dd"
+  },
+  "passport": {
+   "text": "I lost my passport",
+   "voice": "en-US-JennyNeural",
+   "v": "02d4e6e244"
+  },
+  "stolen": {
+   "text": "I've been robbed",
+   "voice": "en-US-JennyNeural",
+   "v": "56fde6928d"
+  },
+  "lost": {
+   "text": "I'm lost",
+   "voice": "en-US-JennyNeural",
+   "v": "fbb0cb348d"
+  }
+ }
+}
