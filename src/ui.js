@@ -16,12 +16,17 @@ export function phraseHtml({ text, pron }, lang) {
 
 /** Frase grande per le schede, con le frecce dei toni dove servono. */
 export function bigPhraseHtml(item, lang) {
-  if (!LANGS[lang].tones) return `<div class="big">${phraseHtml(item, lang)}</div>`;
-  const syllables = item.text.split(' ').map((syl) => {
-    const arrow = /^(ATM|Wi-Fi)/.test(syl) ? '' : toneOf(syl);
-    return `<span class="syl"><span lang="${lang}">${esc(syl)}</span><i aria-hidden="true">${arrow}</i></span>`;
+  const { tones } = LANGS[lang];
+  if (!tones) return `<div class="big">${phraseHtml(item, lang)}</div>`;
+  // Vietnamita: frecce sulla frase scritta. Cinese: sul pinyin, con i caratteri sotto.
+  const onText = tones.from === 'text';
+  const attr = onText ? ` lang="${lang}"` : '';
+  const syllables = (onText ? item.text : item.pron).split(' ').map((syl) => {
+    const arrow = /^(ATM|Wi-Fi)/.test(syl) ? '' : toneOf(syl, lang);
+    return `<span class="syl"><span${attr}>${esc(syl)}</span><i aria-hidden="true">${arrow}</i></span>`;
   }).join(' ');
-  return `<div class="big"><span class="lead">${syllables}</span><span class="sub">${esc(item.pron)}</span></div>`;
+  const sub = onText ? `<span class="sub">${esc(item.pron)}</span>` : `<span class="sub" lang="${lang}">${esc(item.text)}</span>`;
+  return `<div class="big"><span class="lead">${syllables}</span>${sub}</div>`;
 }
 
 export function soundButtons(item, lang) {

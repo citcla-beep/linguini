@@ -9,8 +9,8 @@ from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
 from openpyxl.worksheet.datavalidation import DataValidation
 
 OUT = Path(__file__).resolve().parent.parent / "revisione"
-NAMES = {"km": "Khmer", "vi": "Vietnamese"}
-FONTS = {"km": "Khmer UI", "vi": "Arial"}
+# Lingue, nomi e font arrivano da src/langs.js (campo review), tramite esporta-frasi.mjs
+TALL = {"km", "zh", "ja"}  # scritture che hanno bisogno di righe più alte
 HEAD = ["ID", "Priority", "Topic", "Meaning (English)", "Phrase", "Correct?", "Better phrase", "Comments"]
 WIDTHS = [16, 10, 16, 32, 42, 11, 42, 36]
 HEADER_ROW = 8
@@ -20,8 +20,8 @@ line = Side(style="thin", color="C3CFF0")
 border = Border(bottom=line)
 
 
-def build(lang, rows):
-    name = NAMES[lang]
+def build(lang, info):
+    name, font, rows = info["name"], info["font"], info["rows"]
     wb = Workbook()
     ws = wb.active
     ws.title = f"{name} review"
@@ -56,13 +56,13 @@ def build(lang, rows):
             cell = ws.cell(n, col, value)
             script = col in (5, 7) and not is_example
             cell.font = Font(
-                name=FONTS[lang] if script else "Arial", size=13 if script else 11, italic=is_example,
+                name=font if script else "Arial", size=13 if script else 11, italic=is_example,
                 bold=col == 2, color="C42834" if col == 2 else "52608F" if is_example or col == 1 else "000000")
             cell.alignment = Alignment(vertical="center", wrap_text=True)
             cell.border = border
             if col >= 6 and not is_example:
                 cell.fill = PatternFill("solid", fgColor=YELLOW)
-        ws.row_dimensions[n].height = 42 if lang == "km" else 34
+        ws.row_dimensions[n].height = 42 if lang in TALL else 34
 
     first, last = HEADER_ROW + 2, HEADER_ROW + 1 + len(rows)
     choice = DataValidation(type="list", formula1='"Yes,No"', allow_blank=True)
@@ -83,5 +83,5 @@ def build(lang, rows):
 
 
 OUT.mkdir(exist_ok=True)
-for code, phrases in json.loads(sys.stdin.buffer.read().decode("utf8")).items():
-    build(code, phrases)
+for code, info in json.loads(sys.stdin.buffer.read().decode("utf8")).items():
+    build(code, info)

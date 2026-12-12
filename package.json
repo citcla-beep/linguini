@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Frasi utili per viaggiare: vietnamita, cambogiano e inglese",
+  "description": "Frasi utili per viaggiare: vietnamita, cambogiano, cinese, giapponese, spagnolo e inglese",
   "scripts": {
     "start": "node server.mjs",
     "test": "node --test",

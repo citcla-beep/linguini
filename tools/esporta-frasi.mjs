@@ -1,5 +1,5 @@
 // Stampa in JSON le frasi da far controllare (le usa crea-fogli.py).
-import { UNITS } from '../src/content.js';
+import { LANGS, UNITS } from '../src/content.js';
 import { unitsFor } from '../src/engine.js';
 
 // Il revisore può non sapere l'italiano: il significato è in inglese.
@@ -18,4 +18,7 @@ const rows = (lang) => unitsFor(lang).flatMap((u) => u.phrases).map((item) => ({
   urgent: item.unitId === 'emergenze' || URGENT.has(item.id),
 })).sort((a, b) => b.urgent - a.urgent);
 
-process.stdout.write(JSON.stringify({ km: rows('km'), vi: rows('vi') }));
+// Una voce per ogni lingua da far rivedere: { lingua: { name, font, rows } }
+const out = Object.fromEntries(Object.entries(LANGS).filter(([, l]) => l.review)
+  .map(([lang, { review }]) => [lang, { ...review, rows: rows(lang) }]));
+process.stdout.write(JSON.stringify(out));

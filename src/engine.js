@@ -47,25 +47,26 @@ export function shuffle(list, rng = Math.random) {
   return out;
 }
 
-const TONES = {
-  '̀': ['↘', 'scende piano'],
-  '́': ['↗', 'sale'],
-  '̉': ['∪', 'scende e risale'],
-  '̃': ['≀', 'sale con uno stacco in gola'],
-  '̣': ['↓', 'basso e troncato'],
-};
-export const TONE_LEGEND = [['→', 'piatto'], ...Object.values(TONES)];
-
-/** Tono di una sillaba vietnamita, ricavato dai segni diacritici. */
-export function toneOf(syllable) {
-  for (const ch of syllable.normalize('NFD')) if (TONES[ch]) return TONES[ch][0];
-  return '→';
+/** Legenda dei toni di una lingua (vuota se la lingua non ha toni). */
+export function toneLegend(lang) {
+  const { tones } = LANGS[lang];
+  return tones ? [tones.none, ...Object.values(tones.marks)] : [];
 }
+
+/** Freccia del tono di una sillaba, ricavata dai segni diacritici (vietnamita, pinyin). */
+export function toneOf(syllable, lang) {
+  const { marks, none } = LANGS[lang].tones;
+  for (const ch of syllable.normalize('NFD')) if (marks[ch]) return marks[ch][0];
+  return none[0];
+}
+
+// Punteggiatura da togliere dalle tessere, anche spagnola (¿ ¡) e cinese/giapponese (？ ！ 。 ，)
+const TILE_PUNCT = /[?!.,…¿¡？！。，、]/g;
 
 /** Tessere senza punteggiatura né maiuscola iniziale, che svelerebbero l'ordine. */
 export function tilesOf(item) {
   return item.chunks.map((chunk, i) => {
-    let text = chunk.replace(/[?!.,…]/g, '');
+    let text = chunk.replace(TILE_PUNCT, '');
     if (i === 0 && !/^I\b/.test(text)) text = text[0].toLowerCase() + text.slice(1);
     return { text, pron: item.pronChunks[i] };
   });

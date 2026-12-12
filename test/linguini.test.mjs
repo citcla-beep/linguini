@@ -15,7 +15,7 @@ test('contenuti: id unici, blocchi allineati, niente campi vuoti', () => {
       const [t, r] = [text.split('|'), pron.split('|')];
       assert.equal(t.length, r.length, `${ph.id}/${lang}: ${t.length} blocchi di testo, ${r.length} di pronuncia`);
       assert.ok([...t, ...r].every((s) => s.trim()), `${ph.id}/${lang}: blocco vuoto`);
-      if (lang === 'km') assert.match(text, /[ក-៿]/, `${ph.id}: manca la scrittura khmer`);
+      assert.match(text, LANGS[lang].script, `${ph.id}/${lang}: manca la scrittura della lingua`);
     }
   }
 });
@@ -111,14 +111,41 @@ test('audio: ogni registrazione ha il suo file e corrisponde al testo attuale', 
 });
 
 test('toni vietnamiti', () => {
-  assert.deepEqual(['ba', 'chào', 'nói', 'cảm', 'lỗi', 'được', 'ớt', 'Mười'].map(E.toneOf),
+  assert.deepEqual(['ba', 'chào', 'nói', 'cảm', 'lỗi', 'được', 'ớt', 'Mười'].map((s) => E.toneOf(s, 'vi')),
     ['→', '↘', '↗', '∪', '≀', '↓', '↗', '↘']);
+});
+
+test('toni cinesi, dal pinyin', () => {
+  assert.deepEqual(['mā', 'má', 'mǎ', 'mà', 'ma', 'nǚ', 'lǜ'].map((s) => E.toneOf(s, 'zh')),
+    ['→', '↗', '∪', '↘', '·', '∪', '↘']);
+  assert.equal(E.toneLegend('zh').length, 5);
+  assert.deepEqual(E.toneLegend('ja'), []);
+});
+
+test('lingue: scheda completa e ogni paese in un corso solo', () => {
+  const seen = new Map();
+  for (const [code, l] of Object.entries(LANGS)) {
+    for (const key of ['name', 'hello', 'place', 'bcp47', 'voice', 'intro']) assert.ok(l[key], `${code}: manca ${key}`);
+    assert.ok(l.script instanceof RegExp, `${code}: script`);
+    assert.ok(['text', 'pron'].includes(l.lead), `${code}: lead`);
+    assert.ok(l.voice.startsWith(l.bcp47.split('-')[0]), `${code}: voce di un’altra lingua`);
+    assert.match(l.hello, l.script, `${code}: il saluto non è nella scrittura della lingua`);
+    for (const r of l.regions) {
+      assert.match(r, /^[A-Z]{2}$/, `${code}: paese ${r}`);
+      assert.ok(!seen.has(r), `${r} sia in ${seen.get(r)} sia in ${code}`);
+      seen.set(r, code);
+    }
+    if (l.review) assert.ok(l.review.name && l.review.font, `${code}: review`);
+  }
 });
 
 test('tessere: la maiuscola non svela l’inizio, ma "I" resta maiuscola', () => {
   const tiles = (text) => E.tilesOf({ chunks: text.split('|'), pronChunks: [] }).map((t) => t.text);
   assert.deepEqual(tiles('Is|it|far?'), ['is', 'it', 'far']);
   assert.deepEqual(tiles("I'm|lost"), ["I'm", 'lost']);
+  assert.deepEqual(tiles('¿Dónde|está|el baño?'), ['dónde', 'está', 'el baño']);
+  assert.deepEqual(tiles('¡Está|buenísimo!'), ['está', 'buenísimo']);
+  assert.deepEqual(tiles('这|是|什么？'), ['这', '是', '什么']);
 });
 
 test('voce: punteggio tollerante', () => {

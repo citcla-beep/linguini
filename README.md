@@ -1,6 +1,7 @@
 # Linguini 🍜
 
-App per imparare le frasi che servono in viaggio, in **vietnamita**, **cambogiano (khmer)** e **inglese**.
+App per imparare le frasi che servono in viaggio, in **vietnamita**, **cambogiano (khmer)**, **cinese (mandarino)**,
+**giapponese**, **spagnolo** e **inglese**.
 È una web app installabile (PWA) senza dipendenze né build.
 
 ## Avvio
@@ -48,7 +49,7 @@ anche quella, la frase resta senza audio e non compare negli esercizi di ascolto
 3. Esegui `npm run audio`, poi `npm test`. La prima volta servono circa 14 minuti; se si
    interrompe, rilancialo e riparte da dove era. `npm run audio -- --dry` fa solo il conteggio.
 
-Tutte le frasi insieme sono circa 3.600 caratteri. Lo script non può controllare quale piano hai
+Ogni lingua sono circa 1.000–1.500 caratteri, molto meno del limite mensile del piano gratuito. Lo script non può controllare quale piano hai
 scelto: verifica nel portale che sia **F0**. Ad Azure arrivano solo le frasi, nessun dato personale.
 
 Il riconoscimento vocale dipende dal browser e richiede internet: l'audio può essere inviato
@@ -57,22 +58,36 @@ al servizio vocale del browser. Se non è disponibile, si passa all'autovalutazi
 ## Contenuti
 
 Le frasi sono tutte in `src/content.js`, con il formato spiegato all'inizio del file.
+
+### Aggiungere una lingua
+
+Tutto quello che riguarda una lingua sta in `src/langs.js`: nome, paesi, voce di Azure, scrittura,
+legenda della pronuncia, toni, numeri di emergenza, foglio di revisione. Per aggiungerne una:
+
+1. una voce in `src/langs.js` (i campi sono spiegati all'inizio del file);
+2. le frasi in `src/content.js`, con il codice della lingua accanto a `en`, `vi`, `km`…;
+3. `npm test`, che controlla blocchi, scrittura e paesi; poi `npm run audio`.
+
+App, script e test leggono le lingue da lì. Anche Waytinery: in base al paese della tappa propone
+il corso giusto, quindi una lingua nuova compare anche lì al suo aggiornamento successivo.
 Dopo ogni modifica esegui `npm test`. Se la frase era già registrata, il test fallisce finché
 non esegui di nuovo `npm run audio`.
 
-`npm run revisione` crea in `revisione/` un foglio per il khmer e uno per il vietnamita, con le
+`npm run revisione` crea in `revisione/` un foglio per ogni lingua da rivedere (tutte tranne l'inglese), con le
 istruzioni in inglese e le frasi urgenti in alto. Richiede Python e `pip install openpyxl`. Non
 sovrascrive i fogli esistenti, che potrebbero contenere correzioni.
 
 > **Da far rivedere:** traduzioni e pronunce non sono ancora state controllate da madrelingua.
-> Dai la precedenza al khmer e alle frasi su salute, allergie ed emergenze.
+> Dai la precedenza alle frasi su salute, allergie ed emergenze. Cinese, giapponese e spagnolo sono
+> stati aggiunti dopo e sono ancora tutti da rivedere.
 > Prima di partire verifica anche i numeri di emergenza.
 
 ## Struttura
 
 | File | Contenuto |
 | --- | --- |
-| `src/content.js` | Lingue e frasi |
+| `src/langs.js` | Le lingue: paesi, voce, pronuncia, toni, emergenze |
+| `src/content.js` | Frasi |
 | `src/engine.js` | Lezioni, esercizi, ripasso (logica pura, coperta dai test) |
 | `src/session.js` | Svolgimento di una lezione |
 | `src/app.js` | Percorso, frasario, ripasso, opzioni |

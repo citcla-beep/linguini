@@ -11,9 +11,8 @@ import { unitsFor } from '../src/engine.js';
 
 const AUDIO = fileURLToPath(new URL('../audio/', import.meta.url));
 const INDEX = `${AUDIO}index.json`;
-const VOICES = { vi: 'vi-VN-HoaiMyNeural', km: 'km-KH-SreymomNeural', en: 'en-US-JennyNeural' };
 const SPECIAL = { 'km/yes-m': 'km-KH-PisethNeural' }; // il "sì" maschile con una voce maschile
-const MAX_CHARS = 10_000; // freno di sicurezza: tutte le frasi insieme sono circa 3.600 caratteri
+const MAX_CHARS = 10_000; // freno di sicurezza per ogni esecuzione: ogni lingua sono circa 1.000-1.500 caratteri
 const PAUSE = 3200; // il piano F0 accetta 20 richieste al minuto
 const MAX_TRIES = 5;
 
@@ -27,7 +26,7 @@ function stop(message) {
 
 const index = JSON.parse(await readFile(INDEX, 'utf8'));
 const wanted = Object.keys(LANGS).flatMap((lang) => unitsFor(lang).flatMap((u) => u.phrases)
-  .map(({ id, text }) => ({ lang, id, text, voice: SPECIAL[`${lang}/${id}`] ?? VOICES[lang] })));
+  .map(({ id, text }) => ({ lang, id, text, voice: SPECIAL[`${lang}/${id}`] ?? LANGS[lang].voice })));
 const todo = wanted.filter(({ lang, id, text, voice }) => {
   const clip = index[lang]?.[id];
   return clip?.text !== text || clip.voice !== voice || !existsSync(`${AUDIO}${lang}/${id}.mp3`);

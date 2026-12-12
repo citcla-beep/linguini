@@ -1,6 +1,6 @@
 // Schermate principali: percorso, frasario, ripasso, impostazioni.
 import { LANGS } from './content.js';
-import { unitsFor, lessonsFor, reviewItems, liveStreak, dayNumber, TONE_LEGEND } from './engine.js';
+import { unitsFor, lessonsFor, reviewItems, liveStreak, dayNumber, toneLegend } from './engine.js';
 import { state, save, course, resetCourse } from './store.js';
 import { initVoices, loadClips, isLoadingClips, hasClip, canPlay, say, hush } from './audio.js';
 import { lino, noodlePath, ICONS } from './art.js';
@@ -225,7 +225,7 @@ function settingsView() {
     <p>${lang.intro}</p>
     <p class="hint">La pronuncia scritta è un’approssimazione per chi parla italiano. Se c’è la voce, imita quella.</p>
     ${legend(lang.legend)}
-    ${lang.tones ? `<h2>I toni</h2>${legend(TONE_LEGEND)}` : ''}
+    ${lang.tones ? `<h2>I toni</h2>${legend(toneLegend(state.lang))}` : ''}
     <h2>Progressi</h2>
     <p class="hint">I progressi sono salvati solo su questo dispositivo.</p>
     <button class="btn danger" data-act="reset">Azzera i progressi: ${lang.name.toLowerCase()}</button>`;
