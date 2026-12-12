@@ -301,6 +301,17 @@ function refreshAudio() {
 }
 const downloadAudio = () => loadClips(state.lang, refreshAudio);
 
+// Link da altre app (es. Waytinery): ?lang=vi apre quel corso, &vista=frasario una scheda.
+// I parametri si tolgono subito dall'indirizzo, così ricaricando la pagina non si torna lì.
+const VISTE = { percorso: 'home', frasario: 'book', ripasso: 'review' };
+const params = new URLSearchParams(location.search);
+if (Object.hasOwn(LANGS, params.get('lang') ?? '')) {
+  state.lang = params.get('lang');
+  save();
+  view = VISTE[params.get('vista')] ?? 'home';
+}
+if (params.has('lang') || params.has('vista')) history.replaceState(null, '', location.pathname + location.hash);
+
 initVoices(refreshAudio);
 window.addEventListener('online', downloadAudio);
 render();

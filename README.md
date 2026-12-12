@@ -28,6 +28,11 @@ indirizzo `https://`. Basta un qualsiasi hosting statico.
 
 I progressi sono salvati nel browser (`localStorage`), solo su quel dispositivo.
 
+## Link diretti
+
+`?lang=vi` (oppure `km`, `en`) apre subito quel corso; `&vista=frasario` (oppure `percorso`, `ripasso`)
+apre anche la scheda. Waytinery usa questi link nella giornata, per i paesi delle tappe.
+
 ## Audio
 
 L'app usa per prime le registrazioni in `audio/`. Le scarica tutte alla prima apertura e, su
